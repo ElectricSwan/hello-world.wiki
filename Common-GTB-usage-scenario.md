@@ -1,5 +1,3 @@
-# Common GTB usage scenarios
-
 ## Using GTB and GTI to copy tasks between two different Google accounts
 
 One of the most common scenarios is to backup from one account using GTB and then import the tasks into a different account using GTI.
